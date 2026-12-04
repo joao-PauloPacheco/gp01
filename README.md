@@ -63,8 +63,8 @@ Os sites ficam publicados em:
 | Gabriel Fortunato Rios | Função no projeto |
 | Henrique Matos da Silva Souza | Função no projeto |
 | Leticia Vitoria Pereira Oliveira | Função no projeto |
-| Leticia Vitoria Pereira Oliveira | Função no projeto |
-| Leticia Vitoria Pereira Oliveira | Função no projeto |
+| Enzo Enrico Braga Cavalcante | Função no projeto |
+| Giovana Stefani da Silva | Função no projeto |
 
 **Orientadores:** Prof. Robson Ferreira Lopes e Prof.ª Marcia Pereira
 
