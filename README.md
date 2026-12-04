@@ -66,9 +66,7 @@ Os sites ficam publicados em:
 | Leticia Vitoria Pereira Oliveira | Função no projeto |
 | Leticia Vitoria Pereira Oliveira | Função no projeto |
 
-**Orientação:** 
-Prof. Robson Ferreira Lopes
-Prof.ª Marcia Pereira
+**Orientadores:** Prof. Robson Ferreira Lopes e Prof.ª Marcia Pereira
 
 ## 🏫 Instituição
 
