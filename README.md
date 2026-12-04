@@ -47,30 +47,11 @@ Os projetos de extensão ligam a universidade à comunidade. Nosso grupo trabalh
 
 > A estrutura pode mudar ao longo do desenvolvimento.
 
-## 🚀 Como rodar localmente
-
-1. Clone o repositório:
-   ```bash
-   git clone https://github.com/<usuario>/<repositorio>.git
-   cd <repositorio>
-   ```
-
-2. Abra o `index.html` no navegador **ou** suba um servidor local:
-   ```bash
-   # Python
-   python -m http.server 8000
-
-   # ou Node.js
-   npx serve .
-   ```
-
-3. Acesse `http://localhost:8000`.
-
 ## 🌍 Deploy
 
 Os sites ficam publicados em:
 
-🔗 **[seu-dominio.com.br](https://seu-dominio.com.br)**
+🔗 **[g01.extencom.gru.br](g01.extencom.gru.br)**
 
 <!-- Se usar GitHub Pages: Settings → Pages → Branch: main / root -->
 
@@ -78,12 +59,16 @@ Os sites ficam publicados em:
 
 | Integrante | Função |
 |---|---|
-| Nome Sobrenome | Função no projeto |
-| Nome Sobrenome | Função no projeto |
-| Nome Sobrenome | Função no projeto |
-| Nome Sobrenome | Função no projeto |
+| João Paulo Pacheco | Função no projeto |
+| Gabriel Fortunato Rios | Função no projeto |
+| Henrique Matos da Silva Souza | Função no projeto |
+| Leticia Vitoria Pereira Oliveira | Função no projeto |
+| Leticia Vitoria Pereira Oliveira | Função no projeto |
+| Leticia Vitoria Pereira Oliveira | Função no projeto |
 
-**Orientação:** Prof(a). Nome Sobrenome
+**Orientação:** 
+Prof. Robson Ferreira Lopes
+Prof.ª Marcia Pereira
 
 ## 🏫 Instituição
 
